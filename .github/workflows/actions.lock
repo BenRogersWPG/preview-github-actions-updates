@@ -23,6 +23,7 @@ workflows:
         - 'dacbd/create-issue-action@v2.0.0'
         - 'github/codeql-action@v4.39.5'
         - 'julien-deramond/update-issue-body@v1.2.1'
+        - 'astral-sh/setup-uv@v10.4.0'        
 dependencies:
     'actions/cache@v6.1.0':
         ref: 'v6.1.0'
@@ -111,3 +112,8 @@ dependencies:
         commit: 'sha1-0cd723f2d6e07a1381afeb9a65e97ce1804e8ba2'
         owner_id: 17381666
         repo_id: 642006428
+    'astral-sh/setup-uv@v10.4.0':
+        ref: 'v10.4.0'
+        commit: 'sha1-1db35dd8eee11c5894872e0b383ae6c406cf738d'
+        owner_id: 115962839
+        repo_id: 846733598        
